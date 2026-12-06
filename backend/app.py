@@ -45,8 +45,7 @@ def database_error(exc):
 @app.route("/")
 @app.route("/play")
 def play():
-    # Redirect rather than render the HTML at an alias: relative assets and
-    # navigation must resolve under /frontend/1index/.
+    # Ohjaus säilyttää HTML:n suhteelliset tiedostopolut.
     return redirect(url_for("static", filename="1index/index.html"))
 
 

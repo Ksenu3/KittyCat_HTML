@@ -35,9 +35,7 @@ let balanceRequest = 0;
 let tripsRequest = 0;
 
 
-// =======================
-//    TIETOVISAKYSYMYKSET
-// =======================
+// TIETOVISAKYSYMYKSET
 
 const questions = {
 
@@ -141,9 +139,7 @@ const questions = {
 };
 
 
-// =======================
-//      CATCOIN-SALDO
-// =======================
+// CATCOIN-SALDO
 
 async function updateCoinDisplay() {
     const requestId = ++balanceRequest;
@@ -156,9 +152,7 @@ async function updateCoinDisplay() {
     }
 }
 
-// =======================
-//      MENNEET MATKAT
-// =======================
+// MENNEET MATKAT
 
 const countryFlags = {
 
@@ -232,18 +226,12 @@ async function showTrips() {
 
         card.className = "trip-card";
 
-
-        // Maan lippu
-
         const icon = document.createElement("div");
 
         icon.className = "trip-icon";
 
         icon.textContent =
             (/^[A-Z]{2}$/.test(trip.code || "") ? String.fromCodePoint(...[...trip.code].map(c => 127397 + c.charCodeAt(0))) : countryFlags[trip.country]) || "✈";
-
-
-        // Matkan tiedot
 
         const info = document.createElement("div");
 
@@ -267,17 +255,11 @@ async function showTrips() {
 
         info.append(city, country, date);
 
-
-        // Matkan tila
-
         const tripStatus = document.createElement("div");
 
         tripStatus.className = "trip-status";
 
         tripStatus.textContent = trip.status;
-
-
-        // Lisätään valmis matkakortti
 
         card.append(icon, info, tripStatus);
 
@@ -288,9 +270,7 @@ async function showTrips() {
 }
 
 
-// =======================
-//         ETUSIVU
-// =======================
+// ETUSIVU
 
 function showHome() {
 
@@ -305,9 +285,7 @@ function showHome() {
 }
 
 
-// =======================
-//         CATCOIN
-// =======================
+// CATCOIN
 
 button1.addEventListener("click", function () {
     if (checking) return;
@@ -327,9 +305,7 @@ button1.addEventListener("click", function () {
 });
 
 
-// =======================
-//          MATKAT
-// =======================
+// MATKAT
 
 button2.addEventListener("click", function () {
     if (checking) return;
@@ -345,9 +321,7 @@ button2.addEventListener("click", function () {
 });
 
 
-// =======================
-//         TAKAISIN
-// =======================
+// TAKAISIN
 
 button3.addEventListener("click", function () {
     if (checking) return;
@@ -375,9 +349,7 @@ button3.addEventListener("click", function () {
 });
 
 
-// =======================
-//       VAIKEUSTASOT
-// =======================
+// VAIKEUSTASOT
 
 buttonEasy.addEventListener("click", function () {
 
@@ -393,24 +365,20 @@ buttonHard.addEventListener("click", function () {
 });
 
 
-// =======================
-//   ALOITETAAN TIETOVISA
-// =======================
+// ALOITETAAN TIETOVISA
 
-// Sekoitetaan alkuperäiset kysymysindeksit, ei itse kysymyspankkia.
-// Näin Python tarkistaa edelleen juuri näytetyn kysymyksen vastauksen.
+// Sekoitetaan kysymysindeksit, jotta Python saa oikean tunnisteen.
 function randomQuestionOrder(category, difficulty) {
     const count = questions[category][difficulty].length;
     const order = Array.from({ length: count }, (_, index) => index);
 
-    // Fisher–Yates: jokainen kysymys esiintyy kerran kierroksella.
+    // Fisher–Yates-sekoitus
     for (let i = order.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [order[i], order[j]] = [order[j], order[i]];
     }
 
-    // Vältetään sama aloituskysymys peräkkäisillä kierroksilla,
-    // myös silloin, kun Catcoin-valikko suljetaan ja avataan uudelleen.
+    // Vaihdetaan aloituskysymys myös valikon avaamisen jälkeen.
     try {
         const key = "kitty-cat-quiz-first:" + category + ":" + difficulty;
         const previous = sessionStorage.getItem(key);
@@ -459,9 +427,7 @@ function startQuiz(difficulty) {
 }
 
 
-// =======================
-//    NÄYTETÄÄN KYSYMYS
-// =======================
+// NÄYTETÄÄN KYSYMYS
 
 function showQuestion() {
 
@@ -482,17 +448,11 @@ function showQuestion() {
 
     questionText.textContent = question.question;
 
-
-    // Tyhjennetään edellinen vastaus
-
     answerInput.value = "";
 
     answerInput.disabled = false;
 
     answerInput.classList.remove("hidden");
-
-
-    // Tyhjennetään palaute
 
     feedback.textContent = "";
 
@@ -508,9 +468,7 @@ function showQuestion() {
 }
 
 
-// =======================
-//   TARKISTETAAN VASTAUS
-// =======================
+// TARKISTETAAN VASTAUS
 
 async function checkAnswer() {
     if (checking || answered || !selectedDifficulty) return;
@@ -557,16 +515,12 @@ async function checkAnswer() {
 }
 
 
-// =======================
-//      TARKISTA-NAPPI
-// =======================
+// TARKISTA-NAPPI
 
 checkButton.addEventListener("click", checkAnswer);
 
 
-// =======================
-//     ENTER-NÄPPÄIN
-// =======================
+// ENTER-NÄPPÄIN
 
 answerInput.addEventListener("keydown", function (event) {
 
@@ -581,9 +535,7 @@ answerInput.addEventListener("keydown", function (event) {
 });
 
 
-// =======================
-//     SEURAAVA KYSYMYS
-// =======================
+// SEURAAVA KYSYMYS
 
 nextButton.addEventListener("click", function () {
 
@@ -635,12 +587,9 @@ nextButton.addEventListener("click", function () {
 });
 
 
-// =======================
-//    IKKUNAN AVAUTUMINEN
-// =======================
+// IKKUNAN AVAUTUMINEN
 
-// Avataan suoraan se näkymä,
-// jonka pelaaja valitsi pelisivun yläpalkista.
+// Avataan valittu näkymä.
 
 updateCoinDisplay();
 
