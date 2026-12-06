@@ -1,0 +1,38 @@
+/* Kitty Cat Traveler – yhteiset värit, typografia ja painikkeet. */
+:root {
+    color-scheme: light;
+    --ink: #41354a;
+    --muted: #68566f;
+    --pink: #f6d5e5;
+    --rose: #eab1cd;
+    --sky: #d7edff;
+    --sky-deep: #b6d9f4;
+    --cream: #fff1bd;
+    --mint: #e0efc9;
+    --lavender: #e8def8;
+    --paper: #fffcfa;
+    --line: #aa91ad;
+    --edge: #85728b;
+    --shadow: 0 12px 32px #58435f19;
+    --button-shadow: 0 3px 0 #85728b;
+    --radius: 22px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color: var(--ink);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); font-family: inherit; }
+button, input, a { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button, .next, .back {
+    transition: background-color .15s, box-shadow .15s, transform .15s;
+}
+button:focus-visible, a:focus-visible, input:focus-visible {
+    outline: 3px solid #6c5493;
+    outline-offset: 3px;
+}
+button:disabled { cursor: default; opacity: .65; }
+[hidden], .hidden { display: none !important; }
+@media (prefers-reduced-motion: reduce) {
+    button, .next, .back { transition: none; }
+}

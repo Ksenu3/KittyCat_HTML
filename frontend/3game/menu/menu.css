@@ -1,0 +1,50 @@
+@import url("../../storage/theme.css");
+body { padding: 12px; min-height: 100vh; background: var(--sky); }
+.container { min-height: calc(100vh - 24px); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; background: #f8fcff; }
+.top-menu { display: flex; gap: 10px; padding: 12px; background: var(--pink); border-bottom: 1px solid var(--line); }
+.top-menu button, .side-menu button, #checkButton, #nextButton { border: 1.5px solid var(--edge); border-radius: 14px; color: var(--ink); background: var(--cream); box-shadow: var(--button-shadow); font-weight: 750; cursor: pointer; padding: 12px; }
+.top-menu button { flex: 1; min-width: 0; min-height: 44px; font-size: 16px; }
+.top-menu button:nth-child(2) { background: var(--mint); } .top-menu button:nth-child(3) { background: var(--lavender); }
+.top-menu button:hover, .side-menu button:hover, #checkButton:hover, #nextButton:hover { background: #fff9e5; }
+button:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--edge); }
+.blue-area { padding: 20px; background: linear-gradient(180deg, #edf7ff, #d7edff); min-height: calc(100vh - 100px); }
+.welcome { text-align: center; padding: 55px 10px; }
+.welcome h1 { font-size: clamp(24px, 5vw, 34px); } .welcome p { color: var(--muted); }
+.cloud-decoration { font-size: 65px; color: white; text-shadow: 0 3px 0 var(--line); margin-top: 32px; }
+.game-layout { display: flex; gap: 18px; align-items: stretch; }
+.side-menu { flex: 0 0 220px; display: flex; flex-direction: column; align-items: stretch; gap: 14px; padding: 18px; background: var(--pink); border: 1px solid var(--line); border-radius: var(--radius); }
+.side-menu h2 { margin: 4px 0 0; font-size: 20px; text-align: center; }
+.side-menu button { min-height: 62px; font-size: 17px; background: var(--mint); }
+.side-menu button:nth-of-type(2) { background: var(--lavender); }
+.side-menu button[aria-pressed="true"] { outline: 2px solid #745b91; outline-offset: 2px; }
+.side-menu .reward { display: block; margin-top: 4px; font-size: 13px; font-weight: 650; color: var(--muted); }
+.coin-display { border: 1px solid var(--line); border-radius: 16px; padding: 16px; background: var(--cream); text-align: center; }
+.coin-display p { font-size: 14px; font-weight: 650; margin: 0 0 5px; }
+#coinAmount { font-size: 28px; } #coinAmount::after { content: " ¢"; }
+.question-panel { flex: 1; min-width: 0; padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); text-align: center; }
+.question-panel h2 { margin: 0; font-size: 26px; letter-spacing: -.02em; }
+#difficultyTitle { font-weight: 650; color: var(--muted); margin: 8px 0; }
+#questionNumber { font-size: 14px; color: var(--muted); }
+.question-box { background: var(--lavender); border: 1px solid #cdbfe6; border-radius: 16px; padding: 16px; margin: 16px 0; }
+.question-box h3 { margin: 6px 0; font-size: 20px; line-height: 1.4; overflow-wrap: anywhere; }
+#answerInput { width: 100%; min-height: 48px; padding: 12px; border: 1.5px solid var(--edge); border-radius: 12px; background: white; color: var(--ink); }
+#checkButton, #nextButton { display: block; width: 100%; margin: 14px auto; min-height: 46px; background: var(--mint); }
+#nextButton { background: var(--cream); }
+#feedback { min-height: 24px; margin: 12px 0; font-size: 16px; font-weight: 650; line-height: 1.5; overflow-wrap: anywhere; }
+.trips-view { max-width: 760px; margin: auto; }
+.trips-view h1 { font-size: 28px; text-align: center; margin: 8px 0; }
+.trip-intro { text-align: center; color: var(--muted); margin: 10px 0 22px; }
+.trip-list { display: grid; gap: 12px; }
+.trip-card { display: flex; align-items: center; gap: 16px; padding: 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper); box-shadow: 0 3px 12px #58435f0d; }
+.trip-icon { font-size: 30px; } .trip-info { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.trip-info h3 { margin: 0 0 5px; font-size: 19px; } .trip-info p { margin: 4px 0; color: var(--muted); font-size: 14px; }
+.trip-status { padding: 8px 10px; border-radius: 10px; background: var(--mint); color: #275e33; font-size: 13px; font-weight: 700; }
+.empty-trips { background: var(--paper); padding: 22px; border: 1px dashed var(--line); border-radius: 16px; text-align: center; line-height: 1.6; }
+@media (max-width: 600px) {
+    body { padding: 6px; } .top-menu { gap: 6px; padding: 8px; } .top-menu button { font-size: 14px; padding: 8px 4px; }
+    .blue-area { padding: 12px; } .game-layout { flex-direction: column; gap: 12px; }
+    .side-menu { flex: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 12px; }
+    .side-menu h2, .coin-display { grid-column: 1 / -1; } .side-menu button { min-height: 52px; }
+    .question-panel { padding: 16px; } .question-box h3 { font-size: 18px; }
+    .trip-card { flex-wrap: wrap; gap: 10px; padding: 12px; }
+}

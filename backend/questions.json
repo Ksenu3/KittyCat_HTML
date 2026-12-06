@@ -1,0 +1,263 @@
+{
+  "helppo": [
+    {
+      "question": "Mikä on Suomen pääkaupunki?",
+      "answer": [
+        "helsinki"
+      ]
+    },
+    {
+      "question": "Kuinka monta päivää viikossa on?",
+      "answer": [
+        "7",
+        "seitsemän"
+      ]
+    },
+    {
+      "question": "Mikä eläin sanoo miau?",
+      "answer": [
+        "kissa"
+      ]
+    },
+    {
+      "question": "Mikä on 5 + 5?",
+      "answer": [
+        "10",
+        "kymmenen"
+      ]
+    },
+    {
+      "question": "Mikä on Suomen kansalliseläin?",
+      "answer": [
+        "karhu"
+      ]
+    },
+    {
+      "question": "Minkä värinen banaani yleensä on?",
+      "answer": [
+        "keltainen"
+      ]
+    },
+    {
+      "question": "Mikä planeetta on kotiplaneettamme?",
+      "answer": [
+        "maa"
+      ]
+    },
+    {
+      "question": "Kuinka monta jalkaa hämähäkillä on?",
+      "answer": [
+        "8",
+        "kahdeksan"
+      ]
+    },
+    {
+      "question": "Mikä on maailman suurin maa pinta-alaltaan?",
+      "answer": [
+        "venäjä"
+      ]
+    },
+    {
+      "question": "Mikä on joulukuun viimeinen päivä?",
+      "answer": [
+        "31.12.",
+        "31.12",
+        "31 joulukuuta"
+      ]
+    },
+    {
+      "question": "Mikä on veden kemiallinen kaava?",
+      "answer": [
+        "h2o"
+      ]
+    },
+    {
+      "question": "Mikä eläin on tunnettu pitkästä kaulastaan?",
+      "answer": [
+        "kirahvi"
+      ]
+    },
+    {
+      "question": "Kuinka monta vuodenaikaa Suomessa on?",
+      "answer": [
+        "4",
+        "neljä"
+      ]
+    },
+    {
+      "question": "Mikä on Suomen valuutta?",
+      "answer": [
+        "euro",
+        "euroa"
+      ]
+    },
+    {
+      "question": "Millä aistilla kuuntelemme musiikkia?",
+      "answer": [
+        "kuulo",
+        "korvilla"
+      ]
+    },
+    {
+      "question": "Mikä on punaisen ja sinisen sekoitusväri?",
+      "answer": [
+        "violetti",
+        "liila"
+      ]
+    },
+    {
+      "question": "Mikä lintu ei osaa lentää ja elää Etelämantereella?",
+      "answer": [
+        "pingviini"
+      ]
+    },
+    {
+      "question": "Mikä on 12 - 5?",
+      "answer": [
+        "7",
+        "seitsemän"
+      ]
+    },
+    {
+      "question": "Mikä hedelmä tunnetaan oranssista väristään?",
+      "answer": [
+        "appelsiini"
+      ]
+    },
+    {
+      "question": "Kuinka monta kuukautta vuodessa on?",
+      "answer": [
+        "12",
+        "kaksitoista"
+      ]
+    }
+  ],
+  "vaikea": [
+    {
+      "question": "Mikä on Australian pääkaupunki?",
+      "answer": [
+        "canberra"
+      ]
+    },
+    {
+      "question": "Mikä on maailman suurin valtameri?",
+      "answer": [
+        "tyyni valtameri",
+        "tyyni"
+      ]
+    },
+    {
+      "question": "Missä maassa sijaitsee Machu Picchu?",
+      "answer": [
+        "peru"
+      ]
+    },
+    {
+      "question": "Mikä on Japanin valuutta?",
+      "answer": [
+        "jeni",
+        "jen"
+      ]
+    },
+    {
+      "question": "Mikä on maailman korkein vuori?",
+      "answer": [
+        "mount everest",
+        "everest"
+      ]
+    },
+    {
+      "question": "Mikä on Kanadan pääkaupunki?",
+      "answer": [
+        "ottawa"
+      ]
+    },
+    {
+      "question": "Missä maassa pyramideja sijaitsee Gizassa?",
+      "answer": [
+        "egypti"
+      ]
+    },
+    {
+      "question": "Mikä planeetta tunnetaan punaisena planeettana?",
+      "answer": [
+        "mars"
+      ]
+    },
+    {
+      "question": "Mikä on maailman suurin aavikko?",
+      "answer": [
+        "antarktis",
+        "antarktinen aavikko"
+      ]
+    },
+    {
+      "question": "Kuinka monta sydäntä mustekalalla on?",
+      "answer": [
+        "3",
+        "kolme"
+      ]
+    },
+    {
+      "question": "Mikä on Italian pääkaupunki?",
+      "answer": [
+        "rooma"
+      ]
+    },
+    {
+      "question": "Mikä on kemiallinen merkki kullalle?",
+      "answer": [
+        "au"
+      ]
+    },
+    {
+      "question": "Mikä on maailman pienin valtio?",
+      "answer": [
+        "vatikaani"
+      ]
+    },
+    {
+      "question": "Mikä on Brasilian virallinen kieli?",
+      "answer": [
+        "portugali"
+      ]
+    },
+    {
+      "question": "Mikä on Egyptin pääkaupunki?",
+      "answer": [
+        "kairo"
+      ]
+    },
+    {
+      "question": "Mikä on aurinkokuntamme suurin planeetta?",
+      "answer": [
+        "jupiter"
+      ]
+    },
+    {
+      "question": "Mikä on Sveitsin pääkaupunki?",
+      "answer": [
+        "bern"
+      ]
+    },
+    {
+      "question": "Mikä on maailman pisin joki perinteisen yleiskäsityksen mukaan?",
+      "answer": [
+        "niili"
+      ]
+    },
+    {
+      "question": "Missä kaupungissa sijaitsee Eiffel-torni?",
+      "answer": [
+        "pariisi"
+      ]
+    },
+    {
+      "question": "Mikä on Etelä-Korean pääkaupunki?",
+      "answer": [
+        "seoul",
+        "soul"
+      ]
+    }
+  ]
+}
